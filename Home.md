@@ -1,4 +1,4 @@
-# Welcome to the wiki_OPEN wiki!
+# Welcome to the wiki_OPEN !
 啊偶，前方正在施工……
 
 
